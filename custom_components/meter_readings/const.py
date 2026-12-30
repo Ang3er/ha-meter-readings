@@ -23,6 +23,7 @@ ATTR_READING = "reading"
 ATTR_PRICE = "price"
 ATTR_FACTOR = "factor"
 ATTR_VALID_FROM = "valid_from"
+ATTR_RESET = "reset"
 
 METER_GAS = "gas"
 METER_WATER = "water"
